@@ -11,6 +11,7 @@ Je construis des outils réels : un bot WhatsApp utilisé en production, une bib
 |---|---|---|
 | [IDOSR 201](https://github.com/oussamalahdily/idosr-201) | Bibliothèque numérique pour les stagiaires de l'ISTAG-YM : cours par filière, rôles (administration, formateurs, stagiaires), assistant IA qui répond à partir du contenu des PDF publiés | Node.js, JavaScript, HTML/CSS, Vercel, Redis |
 | [id102](https://github.com/oussamalahdily/id102) | Bot WhatsApp minimaliste : modération de groupe, stickers avec son (`vts`), téléchargement vidéo/musique, assistant IA multi-fournisseurs (`psps`) | Node.js, Baileys, ffmpeg, Termux |
+| [linux-hardening-toolkit](https://github.com/oussamalahdily/linux-hardening-toolkit) | Audit de sécurité Linux en lecture seule : comptes, SSH, pare-feu, ports, permissions — rapport Markdown avec score /100 | Bash |
 | s7_oxly OS | Distribution Linux personnelle basée sur Fedora : console minimale, Kickstart, CLI `oxly`, identité terminal sombre — *en cours de construction* | Fedora, Kickstart, Bash, systemd |
 
 ## Compétences
