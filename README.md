@@ -34,7 +34,3 @@ Je construis des outils réels : un bot WhatsApp utilisé en production, une bib
 - LinkedIn : [lahdily-oussama](https://www.linkedin.com/in/lahdily-oussama/)
 - Instagram : [@s7_osly](https://www.instagram.com/s7_osly/)
 - Email : oussamalahdily@gmail.com
-
----
-
-*En dehors du code : les motos. 🏍️*
